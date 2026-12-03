@@ -3,7 +3,7 @@
     "name": "Mozilla NSS Root Certificate Store",
     "url": "https://hg.mozilla.org/releases/mozilla-release/raw-file/default/security/nss/lib/ckfw/builtins/certdata.txt",
     "tree": "mozilla-release",
-    "sha256": "3ec2b4d240dc12c747eaf450061db84af757c483bbda302f9e29ceb5d70be510"
+    "sha256": "6d177e33ab54b338edfee24dc3868585833636716a320a725137ab4a15927292"
   },
   "generator": {
     "name": "mk-ca-bundle.pl",
@@ -20,8 +20,8 @@
   },
   "bundle": {
     "file": "cacert.pem",
-    "sha256": "9e59bedbd76c933d8745331b9d8751abde626abd470fc4e348b7e4cb51fa74db",
-    "certificate_count": 118
+    "sha256": "42299f2ebff41bd4a248b8e79ff5f21e2f7743fe91f069ad14d609cee10018e1",
+    "certificate_count": 113
   },
-  "generated_at": "2026-11-05T20:00:18Z"
+  "generated_at": "2026-12-03T06:12:10Z"
 }
